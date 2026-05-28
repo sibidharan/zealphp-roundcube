@@ -1,0 +1,5 @@
+services:
+  roundcube:
+    build: .
+    ports:
+      - "9004:8080"
